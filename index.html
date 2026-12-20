@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AstroDash - Space Adventure</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <header class="game-header">
+            <h1>🚀 AstroDash</h1>
+            <p>Collect stars. Dodge asteroids. Conquer 100 levels!</p>
+        </header>
+
+        <section class="game-info">
+
+            <div class="info-box">
+                <span>Level</span>
+                <strong id="level">1</strong>
+            </div>
+
+            <div class="info-box">
+                <span>⭐ Stars</span>
+                <strong id="stars">0</strong>
+            </div>
+
+            <div class="info-box">
+                <span>Score</span>
+                <strong id="score">0</strong>
+            </div>
+
+        </section>
+
+        <section class="progress-section">
+
+            <div class="progress-heading">
+                <span id="goalText">Collect 5 stars to complete the level</span>
+            </div>
+
+            <div class="progress-track">
+                <div id="progressBar"></div>
+            </div>
+
+        </section>
+
+        <section class="game-area">
+
+            <canvas
+                id="gameCanvas"
+                width="360"
+                height="600">
+            </canvas>
+
+        </section>
+
+        
+<section class="game-buttons" id="gameButtons">
+
+    <button id="restartBtn" type="button">
+        🔄 Restart
+    </button>
+
+    <button id="nextBtn" type="button">
+        ➡️ Next Level
+    </button>
+
+</section>
+
+
+       
+<footer class="instructions">
+
+    <p class="mobile-instruction">
+        📱 Touch and drag to move your spaceship.
+    </p>
+
+    <p class="desktop-instruction">
+        ⌨️ Use ← and → arrow keys to move your spaceship.
+    </p>
+
+    <p class="common-instruction">
+        ☄️ Avoid asteroids and collect the required stars!
+    </p>
+
+</footer>
+
+
+    </main>
+
+    <script src="game.js"></script>
+
+</body>
+</html>
